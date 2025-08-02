@@ -1,0 +1,9 @@
+eclipse.preferences.version=1
+encoding//WebContent/main.jsp=UTF-8
+encoding//WebContent/search_results.jsp=UTF-8
+encoding//WebContent/viewservlet.jsp=UTF-8
+encoding//src/max/ReadXML.java=UTF-8
+encoding//src/max/ReadXMLService.java=UTF-8
+encoding//src/max/ReadXMLServiceLocator.java=UTF-8
+encoding//src/max/ReadXMLSoapBindingStub.java=UTF-8
+encoding//src/servletpages/RegServlet.java=UTF-8

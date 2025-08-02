@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC 
+"-//Hibernate/Hibernate Mapping DTD//EN"
+"http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+   <class name="max.EmpDto" table="emp_mst">
+      <id name="empId" type="int" column="e_id">
+         <generator class="native"/>
+      </id>
+      
+      <property name="Name" column="emp_name"/>
+      <property name="Addres" column="emp_add"/>  <!-- Fixed -->
+      <property name="Phone" column="emp_phone"/>
+      <property name="edu" column="emp_city"/>
+      
+   </class>
+</hibernate-mapping>

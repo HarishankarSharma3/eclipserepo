@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- Use this file to deploy some handlers/chains and services      --><!-- Two ways to do this:                                           --><!--   java org.apache.axis.client.AdminClient deploy.wsdd          --><!--      after the axis server is running                          --><!-- or                                                             --><!--   java org.apache.axis.utils.Admin client|server deploy.wsdd   --><!--      from the same directory that the Axis engine runs         --><deployment xmlns="http://xml.apache.org/axis/wsdd/" xmlns:java="http://xml.apache.org/axis/wsdd/providers/java">
+
+  <!-- Services from StateDataService WSDL service -->
+
+  <service name="StateData" provider="java:RPC" style="document" use="literal">
+      <parameter name="wsdlTargetNamespace" value="http://maxi"/>
+      <parameter name="wsdlServiceElement" value="StateDataService"/>
+      <parameter name="schemaQualified" value="http://maxi"/>
+      <parameter name="wsdlServicePort" value="StateData"/>
+      <parameter name="className" value="maxi.StateData"/>
+      <parameter name="wsdlPortType" value="StateData"/>
+      <parameter name="typeMappingVersion" value="1.2"/>
+      <operation xmlns:retNS="http://maxi" xmlns:rtns="http://www.w3.org/2001/XMLSchema" name="allIndiaData" qname="allIndiaData" returnQName="retNS:allIndiaDataReturn" returnType="rtns:string" soapAction="">
+        <parameter xmlns:pns="http://maxi" xmlns:tns="http://www.w3.org/2001/XMLSchema" qname="pns:xml" type="tns:string"/>
+      </operation>
+      <operation xmlns:retNS="http://maxi" xmlns:rtns="http://www.w3.org/2001/XMLSchema" name="getStateDataByXml" qname="getStateDataByXml" returnQName="retNS:getStateDataByXmlReturn" returnType="rtns:string" soapAction="">
+      </operation>
+      <parameter name="allowedMethods" value="getStateDataByXml allIndiaData"/>
+
+  </service>
+</deployment>

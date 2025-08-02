@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+<!-- <script type="text/javascript">
+    function getValue() {
+        var mb = document.getElementById("mb").value;
+
+        if (mb.length !== 10) {
+            document.getElementById("shankar").value = "Invalid";
+            return;
+        }
+
+        var xmlhttp = new XMLHttpRequest();
+        
+        xmlhttp.onreadystatechange = function() {
+          if (xmlhttp.readyState == 4) {
+               console.log("AJAX Response Status:", xmlhttp.status);
+                console.log("AJAX Response Text:", xmlhttp.responseText);
+                
+                if (xmlhttp.status == 200) {
+                    document.getElementById("shankar").value = xmlhttp.responseText;
+                } else {
+                    document.getElementById("shankar").value = "Error";
+                }
+            }
+        };
+
+        console.log("Sending AJAX request to: ok?mob=" + encodeURIComponent(mb));
+        xmlhttp.open("GET", "ok?mob=" + encodeURIComponent(mb), true);
+        xmlhttp.send();
+    }
+</script> -->
+
+</head>
+<body>
+	<form  method="get">
+		<table border="3" bgcolor="cyan">
+			<tr>
+				<td>Mobile</td>
+				<td><input type="text" name="mob" id="mb" size="10"
+					onblur="getValue();"></td>
+					<td> <input type="text" id="shankar"
+					size="6"></td>
+			</tr>
+
+
+			 <tr><td>Mobile</td> <td> <input type="text" name="mob"></td></tr>
+  <tr><td><input type="submit"></td></tr> 
+		</table>
+	</form>
+</body>
+</html>

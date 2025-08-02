@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:context="http://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p" xmlns:lang="http://www.springframework.org/schema/lang"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+ http://www.springframework.org/schema/beans/spring-beans.xsd
+ http://www.springframework.org/schema/lang
+ http://www.springframework.org/schema/lang/spring-lang.xsd">
+
+	<bean class="com.springCore.Student" name="student1">
+		<property name="studentId">
+			<value>56789</value>
+		</property>
+		<property name="studentName">
+			<value>Shankar Sharma</value>
+		</property>
+		<property name="studentCity">
+			<value>Patna</value>
+		</property>
+		<property name="studentNumber">
+			<value>9632501478</value>
+		</property>
+		<property name="studentQulification">
+			<value>MCA </value>
+		</property>
+
+	
+
+
+
+	</bean>
+
+
+
+
+</beans>

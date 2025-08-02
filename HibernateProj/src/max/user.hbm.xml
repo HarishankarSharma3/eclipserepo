@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC 
+"-//Hibernate/Hibernate Mapping DTD//EN"
+"http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd"> 
+
+<hibernate-mapping>
+   <class name = "max.UserDto" table = "user_mst">
+     
+      
+      <id name = "uid" type = "int" column = "u_id">
+         <generator class="native"/>
+      </id>
+      
+      
+      <property name = "name" column = "user_name"> </property>
+      <property name = "add" column = "user_add"></property>
+      <property name = "phone" column = "user_phone"></property>
+       <property name = "city" column = "user_city"></property>
+      
+   </class>
+</hibernate-mapping>
